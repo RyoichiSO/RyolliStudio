@@ -1,0 +1,121 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Ryolli Studio | Roll with the moment</title>
+    <meta
+      name="description"
+      content="Ryolli Studio photobooth rentals. Roll with the moment, where moments unroll."
+    />
+    <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Fredoka:wght@400;500;600;700&family=Montserrat:wght@400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <script type="module" src="/src/main.js"></script>
+  </head>
+  <body>
+    <header class="nav" id="nav">
+      <a href="#top" class="brand" aria-label="Ryolli Studio home">
+        <img class="brand-logo" src="/Black and White Minimalist Simple Modern Bold Typographic Chic Logo.jpg" alt="Ryolli Studio logo" />
+        <span class="brand-text">RYOLLI<small>STUDIO</small></span>
+      </a>
+      <button class="nav-toggle" id="navToggle" aria-label="Toggle menu" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+      <nav class="nav-links" id="navLinks">
+        <a href="#booths">Booths</a>
+        <a href="#packages">Packages</a>
+        <a href="#prints">Prints</a>
+        <a href="#addons">Add-ons</a>
+        <a href="#contact" class="btn btn-small">Book now</a>
+      </nav>
+    </header>
+
+    <main id="top">
+      <section class="hero">
+        <div class="hero-inner">
+          <span class="badge">Launch offer: &#8369;1,000 off the first 10 bookings</span>
+          <h1>Roll with<br />the moment.</h1>
+          <p class="hero-sub">Where moments unroll. Photobooths for weddings, debuts, brand activations and every party in between.</p>
+          <div class="hero-cta">
+            <a href="#packages" class="btn">See packages</a>
+            <a href="#booths" class="btn btn-ghost">Meet the booths</a>
+          </div>
+        </div>
+        <div class="hero-reel" aria-hidden="true">
+          <img src="/Black and White Minimalist Simple Modern Bold Typographic Chic Logo.jpg" alt="" />
+        </div>
+      </section>
+
+      <section class="section" id="booths">
+        <div class="wrap">
+          <h2 class="section-title">Types of photobooth</h2>
+          <p class="section-sub">Pick the booth that fits your space and your crowd.</p>
+          <div class="grid" id="boothGrid"></div>
+        </div>
+      </section>
+
+      <section class="section dark" id="packages">
+        <div class="wrap">
+          <h2 class="section-title">Main photobooth packages</h2>
+          <p class="section-sub">Unlimited sessions and prints in every package.</p>
+          <div class="grid" id="packageGrid"></div>
+        </div>
+      </section>
+
+      <section class="section" id="prints">
+        <div class="wrap">
+          <h2 class="section-title">Print out options</h2>
+          <p class="section-sub">Choose the format your guests take home.</p>
+          <div class="prints" id="printGrid"></div>
+        </div>
+      </section>
+
+      <section class="section tint" id="addons">
+        <div class="wrap">
+          <h2 class="section-title">Add-ons &amp; surcharges</h2>
+          <div class="addons">
+            <div>
+              <h3>Add-ons</h3>
+              <ul class="price-list" id="addonList"></ul>
+            </div>
+            <div>
+              <h3>Surcharges</h3>
+              <ul class="price-list" id="surchargeList"></ul>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section" id="contact">
+        <div class="wrap contact">
+          <h2 class="section-title">Let&rsquo;s book your moment</h2>
+          <p class="section-sub">Tell us about your event and we&rsquo;ll get back to you.</p>
+          <form id="bookingForm" class="form" novalidate>
+            <label>Name<input name="name" required /></label>
+            <label>Email<input name="email" type="email" required /></label>
+            <label>Event type
+              <select name="event" id="eventSelect"></select>
+            </label>
+            <label>Package
+              <select name="package" id="packageSelect"></select>
+            </label>
+            <label>Event date<input name="date" type="date" /></label>
+            <label class="full">Message<textarea name="message" rows="4"></textarea></label>
+            <button class="btn" type="submit">Send inquiry</button>
+            <p class="form-note" id="formNote" role="status"></p>
+          </form>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <img class="footer-logo" src="/Black and White Minimalist Simple Modern Bold Typographic Chic Logo.jpg" alt="Ryolli Studio" />
+      <p>&copy; <span id="year"></span> Ryolli Studio &middot; Roll with the moment.</p>
+    </footer>
+  </body>
+</html>
